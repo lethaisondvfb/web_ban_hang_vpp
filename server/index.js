@@ -483,7 +483,7 @@ app.post('/api/admin/google-sheets/test', requireAdmin, async (req, res) => {
     createdAt: formatViDateTime(),
     customerName: 'Khách hàng kiểm thử (Test)',
     customerPhone: '0900000000',
-    customerEmail: 'test@vpphongminh.vn',
+    customerEmail: 'test@vpphuyentrang.vn',
     shippingAddress: '25 Lý Thường Kiệt, Hoàn Kiếm, Hà Nội',
     items: [
       {
@@ -534,5 +534,5 @@ if (fs.existsSync(DIST_DIR)) {
 
 const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
-  console.log(`[API] VPP Hong Minh server running on http://localhost:${PORT}`);
+  console.log(`[API] VPP Huyen Trang server running on http://localhost:${PORT}`);
 });

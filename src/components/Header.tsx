@@ -94,11 +94,11 @@ export const Header: React.FC = () => {
 
           <div className="flex items-center gap-4 shrink-0">
             <a
-              href={`mailto:${settings?.email || 'cskh@vpphongminh.vn'}`}
+              href={`mailto:${settings?.email || 'cskh@vpphuyentrang.vn'}`}
               className="hidden sm:inline-flex items-center gap-1 hover:text-white transition"
             >
               <Mail className="w-3.5 h-3.5 text-amber-400" />
-              {settings?.email || 'cskh@vpphongminh.vn'}
+              {settings?.email || 'cskh@vpphuyentrang.vn'}
             </a>
             <Link
               to="/lien-he"
@@ -131,7 +131,7 @@ export const Header: React.FC = () => {
             </div>
             <div className="leading-tight">
               <div className="font-extrabold text-lg sm:text-xl tracking-tight text-brand-red">
-                {settings?.storeName || 'VPP Hồng Minh'}
+                {settings?.storeName || 'VPP Huyền Trang'}
               </div>
               <div className="text-[11px] font-medium text-gray-500 hidden sm:block">
                 {settings?.logoSubtitle || 'VĂN PHÒNG PHẨM TRỰC TUYẾN'}

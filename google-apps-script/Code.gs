@@ -183,7 +183,7 @@ function doPost(e) {
 function doGet() {
   return jsonResponse({
     ok: true,
-    service: 'VPP Hong Minh - Google Sheets Order Webhook',
+    service: 'VPP Huyen Trang - Google Sheets Order Webhook',
     status: 'ready'
   });
 }

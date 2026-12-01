@@ -68,7 +68,7 @@ export const ContactPage: React.FC = () => {
           HỖ TRỢ KHÁCH HÀNG & ĐỐI TÁC B2B
         </span>
         <h1 className="text-2xl sm:text-3xl font-extrabold">
-          Liên hệ với {settings?.storeName || 'VPP Hồng Minh'}
+          Liên hệ với {settings?.storeName || 'VPP Huyền Trang'}
         </h1>
         <p className="text-sm sm:text-base text-gray-200 mt-2 max-w-2xl">
           Đội ngũ tư vấn sẵn sàng hỗ trợ đặt hàng sỉ/lẻ, gửi bảng báo giá doanh nghiệp có chiết khấu
@@ -106,7 +106,7 @@ export const ContactPage: React.FC = () => {
                 <div>
                   <div className="text-xs text-gray-500">Email hỗ trợ & Báo giá</div>
                   <div className="font-bold text-gray-900">
-                    {settings?.email || 'cskh@vpphongminh.vn'}
+                    {settings?.email || 'cskh@vpphuyentrang.vn'}
                   </div>
                 </div>
               </div>

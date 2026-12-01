@@ -137,7 +137,7 @@ export const CartPage: React.FC = () => {
             <h1 className="text-2xl font-extrabold text-gray-900">Đặt hàng thành công!</h1>
             <p className="text-sm text-gray-500">
               Cảm ơn <strong>{placedOrder.customerName}</strong> đã mua sắm tại{' '}
-              {settings?.storeName || 'VPP Hồng Minh'}.
+              {settings?.storeName || 'VPP Huyền Trang'}.
             </p>
             <div className="inline-block mt-2 px-4 py-1.5 rounded-full bg-brand-lightRed text-brand-red font-mono font-bold text-sm">
               Mã đơn hàng: {placedOrder.orderCode}
@@ -148,7 +148,7 @@ export const CartPage: React.FC = () => {
           <div className="p-4 rounded-xl border bg-emerald-50 border-emerald-200 text-emerald-900 text-sm">
             <div className="font-bold">Đơn hàng đã được tiếp nhận!</div>
             <p className="text-xs mt-1 text-emerald-800">
-              Nhân viên của {settings?.storeName || 'VPP Hồng Minh'} sẽ liên hệ qua số điện thoại{' '}
+              Nhân viên của {settings?.storeName || 'VPP Huyền Trang'} sẽ liên hệ qua số điện thoại{' '}
               <strong>{placedOrder.customerPhone}</strong> để xác nhận và giao hàng sớm nhất.
               Cần hỗ trợ gấp vui lòng gọi Hotline <strong>{settings?.hotline || '1900 6886'}</strong>.
             </p>

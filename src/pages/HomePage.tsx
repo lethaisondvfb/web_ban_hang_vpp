@@ -373,7 +373,7 @@ export const HomePage: React.FC = () => {
             </h3>
             <p className="text-sm text-gray-600 leading-relaxed">
               {settings?.b2bSection?.description ||
-                `${settings?.storeName || 'VPP Hồng Minh'} cung cấp trọn gói giấy in, sổ da khắc logo, bút viết, lưu trữ hồ sơ và dụng cụ học tập cho doanh nghiệp, cơ quan và trường học. Hỗ trợ giao hàng tận nơi và xuất hóa đơn VAT đầy đủ.`}
+                `${settings?.storeName || 'VPP Huyền Trang'} cung cấp trọn gói giấy in, sổ da khắc logo, bút viết, lưu trữ hồ sơ và dụng cụ học tập cho doanh nghiệp, cơ quan và trường học. Hỗ trợ giao hàng tận nơi và xuất hóa đơn VAT đầy đủ.`}
             </p>
           </div>
           <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">

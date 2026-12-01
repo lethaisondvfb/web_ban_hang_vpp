@@ -14,7 +14,7 @@ interface CartContextValue {
   clearCart: () => void;
 }
 
-const STORAGE_KEY = 'vpp_hong_minh_cart_v1';
+const STORAGE_KEY = 'vpp_huyen_trang_cart_v1';
 
 const CartContext = createContext<CartContextValue>({
   items: [],

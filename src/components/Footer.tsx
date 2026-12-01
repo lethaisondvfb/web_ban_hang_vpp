@@ -63,7 +63,7 @@ export const Footer: React.FC = () => {
               {settings?.logoText || 'HM'}
             </div>
             <div className="text-lg font-bold text-white">
-              {settings?.storeName || 'VPP Hồng Minh'}
+              {settings?.storeName || 'VPP Huyền Trang'}
             </div>
           </div>
           <p className="text-sm text-gray-400 leading-relaxed mb-4">
@@ -83,7 +83,7 @@ export const Footer: React.FC = () => {
             </div>
             <div className="flex items-center gap-2">
               <Mail className="w-4 h-4 text-brand-red shrink-0" />
-              <span>{settings?.email || 'cskh@vpphongminh.vn'}</span>
+              <span>{settings?.email || 'cskh@vpphuyentrang.vn'}</span>
             </div>
             <div className="flex items-center gap-2">
               <Clock className="w-4 h-4 text-brand-red shrink-0" />

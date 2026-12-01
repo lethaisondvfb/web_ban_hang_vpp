@@ -1,4 +1,4 @@
-# VPP Hồng Minh Online — Website Bán Hàng Văn Phòng Phẩm
+# VPP Huyền Trang Online — Website Bán Hàng Văn Phòng Phẩm
 
 Website thương mại điện tử bán hàng văn phòng phẩm lấy cảm hứng từ kiến trúc **VPP Hồng Hà Online** (`vpphonghaonline.com.vn`), bao gồm đầy đủ giao diện bán hàng, giỏ hàng đẩy đơn tự động lên **Google Sheets**, và **Trang quản trị Admin** cập nhật sản phẩm & thông tin cửa hàng theo thời gian thực.
 

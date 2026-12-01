@@ -14,7 +14,7 @@
     "bankInfo": {
       "bankName": "Vietcombank - CN Sở Giao Dịch",
       "accountNumber": "0011004567890",
-      "accountHolder": "CONG TY CP VAN PHONG PHAM HONG MINH"
+      "accountHolder": "CONG TY CP VAN PHONG PHAM HUYEN TRANG"
     },
     "branches": [],
     "googleSheetsWebhookUrl": "https://script.google.com/macros/s/AKfycbwzE9Kun-rhSKIt3n_7cr3n7I8eolcz_AnsHWK1TMA-_mcqanASpAnkyJf5Z7xgUkeUfQ/exec",
@@ -181,7 +181,7 @@
       "shortDesc": "Giấy trắng tự nhiên 70gsm không lem mực, gáy dán bền đẹp cho học sinh THCS & THPT.",
       "description": "Lốc 5 quyển vở kẻ ngang 120 trang dòng Study Classic được sản xuất từ bột giấy nguyên chất, độ trắng tự nhiên 82% ISO chống mỏi mắt khi viết lâu. Đường kẻ in sắc nét, gáy may chỉ kết hợp keo nhiệt giúp mở phẳng 180 độ dễ dàng.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (Schooline)",
+        "Thương hiệu": "VPP Huyền Trang (Schooline)",
         "Kích thước": "175 x 250 mm (B5)",
         "Số trang": "120 trang cả bìa",
         "Định lượng giấy": "70 g/m² — Không lem mực máy",
@@ -210,7 +210,7 @@
       "shortDesc": "Vở ô ly tiểu học giấy dày 100gsm chuyên dùng cho bút máy, hoàn toàn không thấm sang mặt sau.",
       "description": "Dòng vở 4 ô ly vuông 2x2mm đạt chuẩn Bộ GD&ĐT cho học sinh tiểu học luyện chữ đẹp. Bề mặt giấy mịn, độ dày 100gsm chịu mực bút máy cực tốt.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (Schooline)",
+        "Thương hiệu": "VPP Huyền Trang (Schooline)",
         "Kích thước": "170 x 240 mm",
         "Số trang": "48 trang",
         "Định lượng giấy": "100 g/m² cao cấp",
@@ -239,7 +239,7 @@
       "shortDesc": "Combo sổ tay bìa da PU vân sang trọng 200 trang giấy kem 100gsm kèm bút ký mực nước.",
       "description": "Thiết kế lịch lãm dành cho quản lý, nhân viên văn phòng và làm quà tặng doanh nghiệp. Bìa da PU mềm mại có dây đánh dấu lụa, khe cài bút và ngăn đựng danh thiếp tiện dụng.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (Executive)",
+        "Thương hiệu": "VPP Huyền Trang (Executive)",
         "Kích thước": "148 x 210 mm (A5)",
         "Số trang": "200 trang giấy kem chống lóa",
         "Chất liệu bìa": "Da PU cao cấp may viền",
@@ -268,7 +268,7 @@
       "shortDesc": "Lò xo thép sơn tĩnh điện xoay 360 độ, bìa nhựa PP bền bỉ phù hợp ghi chép cuộc họp & bài giảng.",
       "description": "Sổ lò xo kép B5 với giấy kẻ ngang chấm bi tinh tế (dot-grid) giúp dễ dàng viết, vẽ sơ đồ tư duy hoặc lập kế hoạch công việc hàng tuần.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh",
+        "Thương hiệu": "VPP Huyền Trang",
         "Kích thước": "176 x 250 mm (B5)",
         "Số trang": "200 trang (100 tờ)",
         "Định lượng giấy": "80 g/m²",
@@ -296,7 +296,7 @@
       "shortDesc": "Ngòi bi hợp kim 0.5mm viết trơn mượt, mực khô nhanh không lem tay, tặng kèm 1 bút máy cao cấp.",
       "description": "Dòng bút gel bán chạy nhất cho học sinh, sinh viên và nhân sự văn phòng. Công thức mực gel gốc nước ra mực đều ngay từ nét đầu tiên, đệm tay cao su êm ái chống trượt.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (WritePro)",
+        "Thương hiệu": "VPP Huyền Trang (WritePro)",
         "Đầu ngòi": "0.5 mm siêu mượt",
         "Màu mực": "Xanh / Đen / Đỏ (Tùy chọn trong ghi chú)",
         "Đóng gói": "12 cây bút gel + 1 bút máy",
@@ -324,7 +324,7 @@
       "shortDesc": "Ngòi thép mài thủ công tạo nét thanh nét đậm rõ ràng, trọng lượng cân bằng chống mỏi tay.",
       "description": "Bút máy nét hoa luyện chữ đẹp với thân hợp kim sơn tĩnh điện bóng đẹp, kèm sẵn piston bơm mực và dùng được ống mực tiện lợi.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (WritePro)",
+        "Thương hiệu": "VPP Huyền Trang (WritePro)",
         "Loại ngòi": "Ngòi kim tinh thanh đậm",
         "Chất liệu": "Hợp kim nhẹ cao cấp",
         "Phụ kiện": "Hộp đựng + Piston hút mực",
@@ -352,7 +352,7 @@
       "shortDesc": "Giấy in A4 chuẩn 80gsm không kẹt giấy, in đảo 2 mặt rõ nét cho máy in laser & phun màu.",
       "description": "Giấy in văn phòng A4 Delus 80gsm cắt cạnh bằng công nghệ laser chính xác, ít bụi giấy giúp bảo vệ trống máy in và photocopy. Thích hợp in hợp đồng, báo cáo, hồ sơ thầu.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (Pro-Line)",
+        "Thương hiệu": "VPP Huyền Trang (Pro-Line)",
         "Khổ giấy": "A4 (210 x 297 mm)",
         "Định lượng": "80 g/m²",
         "Độ trắng": "92% ISO",
@@ -381,7 +381,7 @@
       "shortDesc": "Combo nguyên thùng 2.500 tờ giá sỉ tối ưu chi phí in ấn tài liệu nội bộ cho doanh nghiệp.",
       "description": "Thùng 5 ram giấy A4 70gsm đóng gói chống ẩm tuyệt đối, vận hành trơn tru ở tốc độ cao cho máy photocopy công nghiệp và máy in văn phòng.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (Pro-Line)",
+        "Thương hiệu": "VPP Huyền Trang (Pro-Line)",
         "Khổ giấy": "A4 (210 x 297 mm)",
         "Định lượng": "70 g/m²",
         "Đóng gói": "5 ram x 500 tờ = 2.500 tờ / thùng",
@@ -409,7 +409,7 @@
       "shortDesc": "Trọn bộ văn phòng phẩm thiết yếu tông đen nhám sang trọng: dập ghim số 10, kéo inox, cắt băng keo, kẹp bướm.",
       "description": "Bộ combo tiện lợi giúp set-up nhanh góc làm việc chuyên nghiệp cho nhân sự mới. Chất liệu thép không gỉ và nhựa ABS bền chắc theo tiêu chuẩn văn phòng.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (Pro-Line)",
+        "Thương hiệu": "VPP Huyền Trang (Pro-Line)",
         "Thành phần": "1 Dập ghim + 1 Hộp kim + 1 Kéo inox + 1 Đế cắt băng keo + 1 Hộp kẹp bướm + 1 Bìa nút A4",
         "Màu sắc": "Đen nhám tối giản",
         "Bảo hành": "Đổi mới 7 ngày nếu lỗi NSX",
@@ -437,7 +437,7 @@
       "shortDesc": "Lưu trữ gọn gàng đến 1.500 tờ chứng từ kế toán, hợp đồng với khóa còng thép mạ niken chống gỉ.",
       "description": "Bìa còng 7F bọc màng PP chống ẩm mốc, có lỗ tròn rút tài liệu tiện lợi đi kèm khay kệ hồ sơ 3 tầng chịu lực cao giúp bàn làm việc luôn ngăn nắp.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (Pro-Line)",
+        "Thương hiệu": "VPP Huyền Trang (Pro-Line)",
         "Khổ lưu trữ": "A4 / F4",
         "Độ dày gáy còng": "7 cm (chứa ~500 tờ/còng)",
         "Chất liệu": "Bìa cứng phủ PP + Nhựa PS trong cao cấp",
@@ -465,7 +465,7 @@
       "shortDesc": "36 gam màu tươi sáng dễ chồng lớp, lõi chì bền khó gãy, đạt chứng nhận an toàn không độc hại cho trẻ em.",
       "description": "Họa phẩm Wonderline thiết kế dành cho học sinh yêu mỹ thuật và người thích vẽ minh họa. Hộp thiếc chắc chắn bảo quản chì màu gọn gàng, tặng kèm 1 tập giấy vẽ 160gsm.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (Wonderline)",
+        "Thương hiệu": "VPP Huyền Trang (Wonderline)",
         "Số lượng màu": "36 màu chuyên nghiệp",
         "Tiêu chuẩn an toàn": "EN-71 Châu Âu, không độc hại",
         "Phụ kiện": "Hộp thiếc + Tập giấy vẽ A4",
@@ -493,7 +493,7 @@
       "shortDesc": "6 tông màu pastel hiện đại không che chữ, đầu vát nghiêng 1-4mm dễ kẻ dòng và đánh dấu trọng tâm.",
       "description": "Bộ bút đánh dấu màu pastel nhẹ nhàng giúp việc ôn thi, đọc tài liệu và trang trí bullet journal trở nên hứng thú mà không gây chói mắt. Mực nhanh khô, ít thấm qua giấy mỏng.",
       "specs": {
-        "Thương hiệu": "VPP Hồng Minh (Schooline)",
+        "Thương hiệu": "VPP Huyền Trang (Schooline)",
         "Đóng gói": "Vỉ 6 cây 6 màu pastel",
         "Nét viết": "1.0 mm - 4.0 mm (đầu vát)",
         "Đặc tính mực": "Mực nước mau khô, không mùi hắc",
