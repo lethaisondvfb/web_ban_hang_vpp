@@ -1370,18 +1370,6 @@ export const AdminPage: React.FC = () => {
                           className="w-full px-3.5 py-2 rounded-xl border border-gray-200 text-sm"
                         />
                       </div>
-                      <div className="sm:col-span-2">
-                        <label className="block text-xs font-bold text-gray-700 mb-1">
-                          Mã số thuế / Thông tin pháp lý (hiển thị đáy chân trang)
-                        </label>
-                        <input
-                          value={settingsForm.businessLicense || ''}
-                          onChange={(e) =>
-                            setSettingsForm({ ...settingsForm, businessLicense: e.target.value })
-                          }
-                          className="w-full px-3.5 py-2 rounded-xl border border-gray-200 text-sm"
-                        />
-                      </div>
                       <div>
                         <label className="block text-xs font-bold text-gray-700 mb-1">
                           Mức đơn miễn phí ship (VNĐ)

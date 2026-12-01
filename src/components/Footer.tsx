@@ -54,9 +54,8 @@ export const Footer: React.FC = () => {
 
       {/* Main Footer Columns */}
       <div
-        className={`max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 ${
-          (settings?.branches || []).length > 0 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'
-        } gap-8`}
+        className={`max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 ${(settings?.branches || []).length > 0 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'
+          } gap-8`}
       >
         <div>
           <div className="flex items-center gap-2.5 mb-4">
@@ -161,11 +160,8 @@ export const Footer: React.FC = () => {
 
       {/* Bottom Legal Bar */}
       <div className="border-t border-white/10 py-4 text-xs text-gray-500">
-        <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <div>
-            © {new Date().getFullYear()} {settings?.storeName || 'VPP Hồng Minh'}. All rights reserved.
-          </div>
-          <div>{settings?.businessLicense || 'MST: 0100100216'}</div>
+        <div className="max-w-7xl mx-auto px-4 text-center">
+          © {new Date().getFullYear()} {settings?.storeName || 'VPP Huyền Trang'}. All rights reserved.
         </div>
       </div>
     </footer>
